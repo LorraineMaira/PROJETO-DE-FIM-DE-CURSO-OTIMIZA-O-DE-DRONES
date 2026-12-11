@@ -1,9 +1,13 @@
 // ===================== UI v6 (pool de Workers, Monte Carlo, animação, execuções) =====================
-const TABS=[['cenario','Cenário','🗺'],['drones','Drones','🚁'],['simulacao','Simulação','▶'],['ataque','Ataque','🎯'],['fogodrone','Fogo × Drone','⚔'],['comparacao','Comparação','⚖'],['economia','Economia','💰'],['sensibilidade','Sensibilidade','📈'],['incerteza','Incerteza','🎲'],['resolucao','Resolução','🔬'],['resultados','Resultados','📋'],['execucoes','Execuções','📌']];
+const TABS=[['cenario','Cenário','🗺'],['drones','Drones','🚁'],['simulacao','Simulação','▶'],['ataque','Ataque','🎯'],['fogodrone','Fogo × Drone','⚔'],['comparacao','Comparação','⚖'],['economia','Economia','💰'],['sensibilidade','Sensibilidade','📈'],['incerteza','Incerteza','🎲'],['resolucao','Resolução','🔬'],['resultados','Resultados','📋'],['execucoes','Execuções','📌'],['sobre','Sobre','ℹ']];
 $('nav').innerHTML=TABS.map(t=>`<button data-t="${t[0]}"><span>${t[2]}</span>${t[1]}</button>`).join('');
 $('pills').innerHTML=TABS.map((t,i)=>`<button data-t="${t[0]}"><b>${i+1}</b>${t[1]}</button>`).join('');
 function go(t){document.querySelectorAll('.panel').forEach(e=>e.hidden=e.id!='p_'+t);document.querySelectorAll('[data-t]').forEach(e=>e.classList.toggle('on',e.dataset.t==t))}
 document.querySelectorAll('[data-t]').forEach(e=>e.onclick=()=>go(e.dataset.t));go('cenario');
+function showAbout(k){document.querySelectorAll('[data-sobre]').forEach(e=>{const selected=e.dataset.sobre==k;e.classList.toggle('on',selected);e.setAttribute('aria-selected',selected);e.tabIndex=selected?0:-1});document.querySelectorAll('[role="tabpanel"]').forEach(e=>e.hidden=e.id!='sobre_'+k)}
+const aboutTabs=[...document.querySelectorAll('[data-sobre]')];
+aboutTabs.forEach((e,i)=>{e.onclick=()=>showAbout(e.dataset.sobre);e.onkeydown=event=>{if(event.key!=='ArrowLeft'&&event.key!=='ArrowRight')return;event.preventDefault();const step=event.key==='ArrowRight'?1:-1;const next=aboutTabs[(i+step+aboutTabs.length)%aboutTabs.length];next.focus();showAbout(next.dataset.sobre)}});
+showAbout('visao');
 $('theme').onclick=()=>{const r=document.documentElement;r.dataset.theme=r.dataset.theme=='dark'?'light':'dark'};
 $('fuel').innerHTML=FUELS.map((s,i)=>`<option value="${i}">${s.name}</option>`).join('');
 function refreshModels(){$('model').innerHTML='<option value="-1" selected>— Nenhum (comparar todos) —</option>'+MODELS.map((m,i)=>`<option value="${i}">${m.name} · ${m.pay} L</option>`).join('');
