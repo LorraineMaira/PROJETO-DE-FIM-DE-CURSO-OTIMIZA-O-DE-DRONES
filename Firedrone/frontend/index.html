@@ -40,9 +40,9 @@ canvas{width:100%;aspect-ratio:1;border-radius:12px;display:block;border:3px sol
 .scroll{overflow:auto;max-height:430px}table{border-collapse:collapse;width:100%;font-size:12.5px}th{position:sticky;top:0;background:var(--card);z-index:1}
 th,td{padding:6px 8px;border-bottom:1px solid var(--bd);text-align:right;white-space:nowrap}th:first-child,td:first-child{text-align:left}
 .best td{background:#4f9d5a22;font-weight:700}.hm{color:#fff;text-align:center;font-weight:700}.note{font-size:12px;color:var(--mu)}
+.about-institution{display:flex;align-items:center;justify-content:space-between;gap:20px}.institution-logo{display:block;flex:0 1 auto;max-width:230px;max-height:96px;object-fit:contain;background:#fff;border-radius:8px}.institution-logo.cbmmg{width:96px;height:96px;border-radius:50%}@media(max-width:600px){.about-institution{align-items:flex-start;flex-direction:column}.institution-logo{max-width:min(100%,230px)}}
 
 .sb{display:flex;gap:6px;margin-top:8px}.sb button{flex:1;background:rgba(255,255,255,.1);color:var(--sidefg);border:1px solid rgba(255,255,255,.18);border-radius:10px;padding:7px 4px;font:inherit;font-size:12px;cursor:pointer}
-.about-nav{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 14px}.about-nav button{background:var(--in);color:var(--fg);border:1px solid var(--bd);border-radius:10px;padding:8px 12px;font:inherit;cursor:pointer}.about-nav button.on{background:var(--ac);color:#fff;border-color:var(--ac)}
 .sb button:hover{background:rgba(255,255,255,.2)}#thr{font-size:11px;opacity:.75;margin:6px 0 0}
 .bar{height:6px;background:rgba(255,255,255,.15);border-radius:9px;margin-top:8px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#f4a259,#e4572e);transition:width .25s}
 details{margin:8px 0}summary{cursor:pointer;font-weight:700;font-size:13px}
@@ -141,17 +141,11 @@ details{margin:8px 0}summary{cursor:pointer;font-weight:700;font-size:13px}
 <div class="panel" id="p_execucoes" hidden><div class="card"><h2>Comparar execuções</h2><p class="sub">Use “📌 Guardar esta execução” na aba Resultados após cada simulação. Aqui você compara cenários, drones e frotas lado a lado.</p><div class="scroll" id="hist"></div><button class="btn s" id="hcsv">⬇ Exportar CSV</button><button class="btn s" id="hclr">Limpar</button></div>
 <div class="card"><h2>Comparação gráfica</h2><div class="leg" id="lgh1"></div><div class="scroll" id="hch1"></div><div class="leg" id="lgh2"></div><div class="scroll" id="hch2"></div></div></div>
 <div class="panel" id="p_sobre" hidden>
-<div class="card"><h2>Sobre o FireDrone</h2><p class="sub">Conheça o simulador, o projeto acadêmico, a equipe e a parceria institucional.</p>
-<div class="about-nav" role="tablist" aria-label="Informações sobre o projeto">
-<button type="button" role="tab" id="tab_sobre_visao" aria-controls="sobre_visao" aria-selected="true" data-sobre="visao">📖 Visão Geral</button>
-<button type="button" role="tab" id="tab_sobre_pfc" aria-controls="sobre_pfc" aria-selected="false" data-sobre="pfc">🎓 PFC</button>
-<button type="button" role="tab" id="tab_sobre_equipe" aria-controls="sobre_equipe" aria-selected="false" data-sobre="equipe">👥 Equipe</button>
-<button type="button" role="tab" id="tab_sobre_cbmmg" aria-controls="sobre_cbmmg" aria-selected="false" data-sobre="cbmmg">🤝 Parceria CBMMG</button>
-</div></div>
-<section class="card" id="sobre_visao" role="tabpanel" aria-labelledby="tab_sobre_visao"><h2>📖 Visão Geral</h2><p>O FireDrone é um simulador que integra a propagação de incêndios florestais, a operação de drones e a otimização de frotas e táticas de combate, considerando critérios de contenção e custos operacionais.</p></section>
-<section class="card" id="sobre_pfc" role="tabpanel" aria-labelledby="tab_sobre_pfc" hidden><h2>🎓 PFC</h2><p>O FireDrone foi desenvolvido por Lorraine Maira como Projeto Final de Curso (PFC) na Universidade Federal de Ciência e Inovação de Minas Gerais (UFCIMG).</p></section>
-<section class="card" id="sobre_equipe" role="tabpanel" aria-labelledby="tab_sobre_equipe" hidden><h2>👥 Equipe</h2><p>Lorraine Maira - Desenvolvedora do projeto</p><p>Everthon de Souza Oliveira - Orientador</p><p>Ana Paula Batista - Coorientadora</p></section>
-<section class="card" id="sobre_cbmmg" role="tabpanel" aria-labelledby="tab_sobre_cbmmg" hidden><h2>🤝 Parceria CBMMG</h2><p>O projeto conta com apoio institucional do Corpo de Bombeiros Militar de Minas Gerais (CBMMG), tendo como elo de cooperação Pedro Henrique Moreira Magalhães, da Assessoria Estratégica do CBMMG.</p></section></div>
+<div class="card"><h2>Sobre o FireDrone</h2><p class="sub">Conheça o simulador, o projeto acadêmico, a equipe e a parceria institucional.</p></div>
+<section class="card"><h2>📖 Visão Geral</h2><p>O FireDrone é um simulador que integra a propagação de incêndios florestais, a operação de drones e a otimização de frotas e táticas de combate, considerando critérios de contenção e custos operacionais.</p></section>
+<section class="card"><h2>🎓 PFC</h2><div class="about-institution"><p>O FireDrone foi desenvolvido por Lorraine Maira como Projeto Final de Curso (PFC) na Universidade Federal de Ciência e Inovação de Minas Gerais (UFCIMG).</p><img class="institution-logo" src="assets/logo-ufcimg.png" alt="Logomarca da UFCIMG"></div></section>
+<section class="card"><h2>👥 Equipe</h2><p>Lorraine Maira - Desenvolvedora do projeto</p><p>Everthon de Souza Oliveira - Orientador</p><p>Ana Paula Batista - Coorientadora</p></section>
+<section class="card"><h2>🤝 Parceria CBMMG</h2><div class="about-institution"><p>O projeto conta com apoio institucional do Corpo de Bombeiros Militar de Minas Gerais (CBMMG), tendo como elo de cooperação Pedro Henrique Moreira Magalhães, da Assessoria Estratégica do CBMMG.</p><img class="institution-logo cbmmg" src="assets/logo-cbmmg.png" alt="Brasão do Corpo de Bombeiros Militar de Minas Gerais (CBMMG)"></div></section></div>
 </section></div>
 <script id="core">
 const DR=[['Spider H32X',16,15,7.5,38,15.2,8000,'V'],['Spider H40X',20,15,7.5,44.8,18,10000,'V'],['Spider H60-4',30,15,10,70,28,14000,'P'],['Spider H120',52,15,8,120,40,18000,'P'],['Spider M65',62,15,12.3,111,34,22000,'V'],['Spider H160',72,15,7.5,149,51,25000,'V'],['Spider H200',92,15,9,200,60,38000,'P'],['Spider H300 (100 L)',100,15,11,254,74,48000,'V'],['Spider M400',150,15,10,400,120,70000,'P'],['Spider H300 Firefighting (4×25 kg)',100,15,15,257.8,107.8,55000,'V'],['DJI Agras T10',8,10,8,24.8,13,13999,'V'],['DJI Agras T20P',20,10,7,50,24,17000,'M'],['DJI Agras T25',20,10,7,52,25,23359,'V'],['DJI Agras T30',30,10,8,66.5,26,20000,'M'],['DJI Agras T40',40,10,8,90,38,26000,'M'],['DJI Agras T50',40,10,8,92,40,36699,'V'],['DJI Agras T100',100,20,8,175,75,55000,'P'],['DJI FlyCart 30',30,20,12,95,65,17000,'M'],['XAG P100 Pro',50,10,8,100,45,24000,'M'],['EAVision EA-30X',30,10,8,70,30,15000,'M']];
@@ -636,10 +630,6 @@ $('nav').innerHTML=TABS.map(t=>`<button data-t="${t[0]}"><span>${t[2]}</span>${t
 $('pills').innerHTML=TABS.map((t,i)=>`<button data-t="${t[0]}"><b>${i+1}</b>${t[1]}</button>`).join('');
 function go(t){document.querySelectorAll('.panel').forEach(e=>e.hidden=e.id!='p_'+t);document.querySelectorAll('[data-t]').forEach(e=>e.classList.toggle('on',e.dataset.t==t))}
 document.querySelectorAll('[data-t]').forEach(e=>e.onclick=()=>go(e.dataset.t));go('cenario');
-function showAbout(k){document.querySelectorAll('[data-sobre]').forEach(e=>{const selected=e.dataset.sobre==k;e.classList.toggle('on',selected);e.setAttribute('aria-selected',selected);e.tabIndex=selected?0:-1});document.querySelectorAll('[role="tabpanel"]').forEach(e=>e.hidden=e.id!='sobre_'+k)}
-const aboutTabs=[...document.querySelectorAll('[data-sobre]')];
-aboutTabs.forEach((e,i)=>{e.onclick=()=>showAbout(e.dataset.sobre);e.onkeydown=event=>{if(event.key!=='ArrowLeft'&&event.key!=='ArrowRight')return;event.preventDefault();const step=event.key==='ArrowRight'?1:-1;const next=aboutTabs[(i+step+aboutTabs.length)%aboutTabs.length];next.focus();showAbout(next.dataset.sobre)}});
-showAbout('visao');
 $('theme').onclick=()=>{const r=document.documentElement;r.dataset.theme=r.dataset.theme=='dark'?'light':'dark'};
 $('fuel').innerHTML=FUELS.map((s,i)=>`<option value="${i}">${s.name}</option>`).join('');
 function refreshModels(){$('model').innerHTML='<option value="-1" selected>— Nenhum (comparar todos) —</option>'+MODELS.map((m,i)=>`<option value="${i}">${m.name} · ${m.pay} L</option>`).join('');
