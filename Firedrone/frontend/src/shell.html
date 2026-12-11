@@ -40,6 +40,7 @@ canvas{width:100%;aspect-ratio:1;border-radius:12px;display:block;border:3px sol
 .scroll{overflow:auto;max-height:430px}table{border-collapse:collapse;width:100%;font-size:12.5px}th{position:sticky;top:0;background:var(--card);z-index:1}
 th,td{padding:6px 8px;border-bottom:1px solid var(--bd);text-align:right;white-space:nowrap}th:first-child,td:first-child{text-align:left}
 .best td{background:#4f9d5a22;font-weight:700}.hm{color:#fff;text-align:center;font-weight:700}.note{font-size:12px;color:var(--mu)}
+.about-institution{display:flex;align-items:center;justify-content:space-between;gap:20px}.institution-logo{display:block;flex:0 1 auto;max-width:230px;max-height:96px;object-fit:contain;background:#fff;border-radius:8px}.institution-logo.cbmmg{width:96px;height:96px;border-radius:50%}@media(max-width:600px){.about-institution{align-items:flex-start;flex-direction:column}.institution-logo{max-width:min(100%,230px)}}
 
 .sb{display:flex;gap:6px;margin-top:8px}.sb button{flex:1;background:rgba(255,255,255,.1);color:var(--sidefg);border:1px solid rgba(255,255,255,.18);border-radius:10px;padding:7px 4px;font:inherit;font-size:12px;cursor:pointer}
 .sb button:hover{background:rgba(255,255,255,.2)}#thr{font-size:11px;opacity:.75;margin:6px 0 0}
@@ -142,7 +143,7 @@ details{margin:8px 0}summary{cursor:pointer;font-weight:700;font-size:13px}
 <div class="panel" id="p_sobre" hidden>
 <div class="card"><h2>Sobre o FireDrone</h2><p class="sub">Conheça o simulador, o projeto acadêmico, a equipe e a parceria institucional.</p></div>
 <section class="card"><h2>📖 Visão Geral</h2><p>O FireDrone é um simulador que integra a propagação de incêndios florestais, a operação de drones e a otimização de frotas e táticas de combate, considerando critérios de contenção e custos operacionais.</p></section>
-<section class="card"><h2>🎓 PFC</h2><p>O FireDrone foi desenvolvido por Lorraine Maira como Projeto Final de Curso (PFC) na Universidade Federal de Ciência e Inovação de Minas Gerais (UFCIMG).</p></section>
+<section class="card"><h2>🎓 PFC</h2><div class="about-institution"><p>O FireDrone foi desenvolvido por Lorraine Maira como Projeto Final de Curso (PFC) na Universidade Federal de Ciência e Inovação de Minas Gerais (UFCIMG).</p><img class="institution-logo" src="assets/logo-ufcimg.png" alt="Logomarca da UFCIMG"></div></section>
 <section class="card"><h2>👥 Equipe</h2><p>Lorraine Maira - Desenvolvedora do projeto</p><p>Everthon de Souza Oliveira - Orientador</p><p>Ana Paula Batista - Coorientadora</p></section>
-<section class="card"><h2>🤝 Parceria CBMMG</h2><p>O projeto conta com apoio institucional do Corpo de Bombeiros Militar de Minas Gerais (CBMMG), tendo como elo de cooperação Pedro Henrique Moreira Magalhães, da Assessoria Estratégica do CBMMG.</p></section></div>
+<section class="card"><h2>🤝 Parceria CBMMG</h2><div class="about-institution"><p>O projeto conta com apoio institucional do Corpo de Bombeiros Militar de Minas Gerais (CBMMG), tendo como elo de cooperação Pedro Henrique Moreira Magalhães, da Assessoria Estratégica do CBMMG.</p><img class="institution-logo cbmmg" src="assets/logo-cbmmg.png" alt="Brasão do Corpo de Bombeiros Militar de Minas Gerais (CBMMG)"></div></section></div>
 </section></div>
