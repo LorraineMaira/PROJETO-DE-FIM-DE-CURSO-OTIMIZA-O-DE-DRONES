@@ -42,6 +42,7 @@ th,td{padding:6px 8px;border-bottom:1px solid var(--bd);text-align:right;white-s
 .best td{background:#4f9d5a22;font-weight:700}.hm{color:#fff;text-align:center;font-weight:700}.note{font-size:12px;color:var(--mu)}
 
 .sb{display:flex;gap:6px;margin-top:8px}.sb button{flex:1;background:rgba(255,255,255,.1);color:var(--sidefg);border:1px solid rgba(255,255,255,.18);border-radius:10px;padding:7px 4px;font:inherit;font-size:12px;cursor:pointer}
+.about-nav{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 14px}.about-nav button{background:var(--in);color:var(--fg);border:1px solid var(--bd);border-radius:10px;padding:8px 12px;font:inherit;cursor:pointer}.about-nav button.on{background:var(--ac);color:#fff;border-color:var(--ac)}
 .sb button:hover{background:rgba(255,255,255,.2)}#thr{font-size:11px;opacity:.75;margin:6px 0 0}
 .bar{height:6px;background:rgba(255,255,255,.15);border-radius:9px;margin-top:8px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#f4a259,#e4572e);transition:width .25s}
 details{margin:8px 0}summary{cursor:pointer;font-weight:700;font-size:13px}
@@ -139,4 +140,16 @@ details{margin:8px 0}summary{cursor:pointer;font-weight:700;font-size:13px}
 <div class="card" id="real"><h2>Comparação com o evento real</h2><div class="scroll" id="realtab"></div></div></div>
 <div class="panel" id="p_execucoes" hidden><div class="card"><h2>Comparar execuções</h2><p class="sub">Use “📌 Guardar esta execução” na aba Resultados após cada simulação. Aqui você compara cenários, drones e frotas lado a lado.</p><div class="scroll" id="hist"></div><button class="btn s" id="hcsv">⬇ Exportar CSV</button><button class="btn s" id="hclr">Limpar</button></div>
 <div class="card"><h2>Comparação gráfica</h2><div class="leg" id="lgh1"></div><div class="scroll" id="hch1"></div><div class="leg" id="lgh2"></div><div class="scroll" id="hch2"></div></div></div>
+<div class="panel" id="p_sobre" hidden>
+<div class="card"><h2>Sobre o FireDrone</h2><p class="sub">Conheça o simulador, o projeto acadêmico, a equipe e a parceria institucional.</p>
+<div class="about-nav" role="tablist" aria-label="Informações sobre o projeto">
+<button type="button" role="tab" id="tab_sobre_visao" aria-controls="sobre_visao" aria-selected="true" data-sobre="visao">📖 Visão Geral</button>
+<button type="button" role="tab" id="tab_sobre_pfc" aria-controls="sobre_pfc" aria-selected="false" data-sobre="pfc">🎓 PFC</button>
+<button type="button" role="tab" id="tab_sobre_equipe" aria-controls="sobre_equipe" aria-selected="false" data-sobre="equipe">👥 Equipe</button>
+<button type="button" role="tab" id="tab_sobre_cbmmg" aria-controls="sobre_cbmmg" aria-selected="false" data-sobre="cbmmg">🤝 Parceria CBMMG</button>
+</div></div>
+<section class="card" id="sobre_visao" role="tabpanel" aria-labelledby="tab_sobre_visao"><h2>📖 Visão Geral</h2><p>O FireDrone é um simulador que integra a propagação de incêndios florestais, a operação de drones e a otimização de frotas e táticas de combate, considerando critérios de contenção e custos operacionais.</p></section>
+<section class="card" id="sobre_pfc" role="tabpanel" aria-labelledby="tab_sobre_pfc" hidden><h2>🎓 PFC</h2><p>O FireDrone foi desenvolvido por Lorraine Maira como Projeto Final de Curso (PFC) na Universidade Federal de Ciência e Inovação de Minas Gerais (UFCIMG).</p></section>
+<section class="card" id="sobre_equipe" role="tabpanel" aria-labelledby="tab_sobre_equipe" hidden><h2>👥 Equipe</h2><p>Lorraine Maira - Desenvolvedora do projeto</p><p>Everthon de Souza Oliveira - Orientador</p><p>Ana Paula Batista - Coorientadora</p></section>
+<section class="card" id="sobre_cbmmg" role="tabpanel" aria-labelledby="tab_sobre_cbmmg" hidden><h2>🤝 Parceria CBMMG</h2><p>O projeto conta com apoio institucional do Corpo de Bombeiros Militar de Minas Gerais (CBMMG), tendo como elo de cooperação Pedro Henrique Moreira Magalhães, da Assessoria Estratégica do CBMMG.</p></section></div>
 </section></div>
